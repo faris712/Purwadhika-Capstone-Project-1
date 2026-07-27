@@ -50,5 +50,18 @@ This program solves that issue by offering a clean interactive CLI tool featurin
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-   cd your-repo-name
+   git clone [https://github.com/faris712/Purwadhika-Capstone-Project-1.git]([https://github.com/your-username/your-repo-name](https://github.com/faris712/Purwadhika-Capstone-Project-1.git)
+   cd Purwadhika-Capstone-Project-1
+   ```
+2. **Run the script:**
+   No external dependecies or third-party libraries required! Build strictly using Python built-in standard library functions.
+   ```bash
+   python "Faris Ridho_Capstone_Project_Store_Sales.py"
+   ```
+
+---
+
+## 💻 Tech Stack
+
+* **Language:** Python 3.14.3
+* **Core Concepts:** Data Structures (Lists, Dictionaries, Tuples), Control Flow, Custom Functions, Sorting Algorithms, Defensive Programming, Input Validation
